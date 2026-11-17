@@ -73,58 +73,38 @@ O repositório é organizado em subpastas, cada uma correspondente a um desafio 
 
 Cada desafio é uma experiência prática, onde você aplicará o conhecimento adquirido para explorar novas ferramentas, técnicas e resolver problemas reais. Desde a análise exploratória de dados até a construção, implantação e otimização de modelos de Machine Learning, você terá a oportunidade de aprofundar seu aprendizado de forma progressiva.
 
-| #  |Tarefa                            | Tipo de Problema                                    | Prazo      |
-|----|----------------------------------|-----------------------------------------------------|------------|
 
+| **#** | **Atividade** | **Desafio / Conteúdo** | **Data de referência** |
+| --- | --- | --- | --- |
+| 01 | [Jupyter & Python](./jupyter/) | Preparação do ambiente e análise exploratória de dados com notebooks | 11/08/2026 |
+| 02 | [Datasets](./datasets/) | Seleção, compreensão e preparação de bases de dados para ML | 18/08/2026 |
+| 03 | [Iris](./iris/) | Classificação de espécies e exploração de técnicas de agrupamento | 20/08/2026 |
+| 04 | [Wine Quality](./winequality/) | Classificação da qualidade do vinho com dados físico-químicos | 25/08/2026 |
+| 05 | [Bank](./bank/) | Classificação e avaliação de modelos com dados bancários | 27/08/2026 |
+| 06 | [California Housing](./california/) | Regressão e avaliação de modelos preditivos | 03/09/2026 |
+| 07 | [Air Quality](./airquality/) | Regressão aplicada à qualidade do ar e comparação de modelos | 08/09/2026 |
+| 08 | [Optimization](./optimization/) | Seleção de modelos, validação cruzada e otimização de hiperparâmetros | 10/09/2026 |
+| 09 | [Rules](./rules/) | Descoberta de regras de associação com Apriori e FP-Growth | 15/09/2026 |
+| 10 | [Mall Customers](./mall/) | Segmentação de clientes por técnicas não supervisionadas | 17/09/2026 |
+| 11 | [Clustering](./clustering/) | Agrupamento e avaliação de modelos não supervisionados | 22/09/2026 |
+| 12 | [MLOps](./mlops/) | Exportação de modelos e disponibilização de inferência por API Flask e Docker | 29/09/2026 |
+| 13 | [CRISP-DM](./crisp-dm/) | Metodologia e organização de um projeto de Machine Learning de ponta a ponta | 01/10/2026 |
+| 14 | [AutoML](./automl/) | Automação e comparação de modelos com PyCaret | 06/10/2026 |
+| 15 | [MLflow & DVC](./mlflow/) | Versionamento de dados, pipelines e rastreamento de experimentos | 08/10/2026 |
+| 16 | [RNA](./rna/) | Redes neurais artificiais, perceptrons, treinamento e funções de ativação | 13/10/2026 |
+| 17 | [MongoDB](./mongodb/) | Armazenamento e consulta de dados para aplicações de ML | 15/10/2026 |
+| 18 | [MinIO](./minio/) | Armazenamento de objetos e integração com pipelines e Data Lake | 20/10/2026 |
+| 19 | [NLP](./nlp/) | Análise de sentimentos, TF-IDF, embeddings, similaridade e Transformers | 03/11/2026 |
+| 20 | [Ollama](./ollama/) | Execução local de LLMs, APIs, embeddings e introdução a RAG | 12/11/2026 |
 
 <!--
-| 01 | [Wine Quality](./winequality/)   | Fluxo de Trabalho para um problema de Classificação | 31/03/2026 |
-| 02 | [MLOps](./mlops/)                | Implantação de uma API para servir Modelos de ML    | 08/04/2026 |
-| 03 | [Air Quality](./airquality/)     | Fluxo de Trabalho para um problema de Regressão     | 15/04/2026 |
-| 02 | [Wine Quality - Tarefa de Regressão](./airquality/) | 28/02/2025 |
-| 03 | [California](./california/)      | Regressão                              | xx/xx/2025 |
-| 04 | [Mall](./mall/)                  | Agrupamento                            | xx/xx/2025 |
-| 05 | [Iris](./iris/)                  | Agrupamento                            | xx/xx/2025 |
-| 05 | [Bank](./bank/)                  | Agrupamento & Classificação            | xx/xx/2025 |
-| 06 | [Datasets](./datasets/)          | Classificação, Regressão & Agrupamento | xx/xx/2025 |
-| 07 | [Rules](./rules/)                | Regras de Associação                   | xx/xx/2025 |
-| 08 | [Optimization](./optimization/)  | Otimização de Modelos de ML            | xx/xx/2025 |
-| 09 | [Reinforcement](./reinforcement/)| Aprendizagem por Reforço               | xx/xx/2025 |
-| 10 | [RNA](./rna/)                    | Redes Neurais Artificiais              | xx/xx/2025 |
-| 11 | [NLP](./nlp/)                    | Processamento de Linguagem Natural     | xx/xx/2025 |
-
-| 14 | [CRISP-DM](./crisp/)             | Projeto Fim a Fim de ML                | xx/xx/2025 |
-
-Submeta aqui todos os notebooks em formato .ipynb contendo a resolução das atividades que você realizou individualmente durante nossas aulas práticas. 
-•	Air Quality Dataset:
-https://github.com/klaytoncastro/idp-machinelearning/tree/main/airqualityLinks to an external site.
-•	Bank Dataset:
-https://github.com/klaytoncastro/idp-machinelearning/tree/main/bankLinks to an external site.
-•	California Dataset:
-https://github.com/klaytoncastro/idp-machinelearning/tree/main/californiaLinks to an external site.
-•	Mall Customers Dataset:
-https://github.com/klaytoncastro/idp-machinelearning/tree/main/clusteringLinks to an external site.
-•	Iris Dataset:
-https://github.com/klaytoncastro/idp-machinelearning/tree/main/irisLinks to an external site.
-•	Sentiment Analysis
-https://github.com/klaytoncastro/idp-machinelearning/tree/main/nlpLinks to an external site.
-Instruções:
-1.	Nomeie seu arquivo como nome_atividade_nome_aluno.ipynb.
-Exemplo: airquality_joao_silva.ipynb.
-2.	Certifique-se de que o notebook está funcionando corretamente antes de enviar.
-3.	Submeta o arquivo até a data limite indicada.
-O representante de cada grupo indicado nas atividades abaixo deve submeter o notebook .ipynb contendo a solução desenvolvida durante as aulas práticas. Certifique-se de que está funcionando corretamente antes de enviar e, registre os nomes dos integrantes do grupo na primeira célula do notebook.
-Atividades:
-•	Reinforcement LearningLinks to an external site.
-•	RNA (Redes Neurais Artificiais)Links to an external site.
-•	Rules (Regras de Associação)Links to an external site.
-Instruções: Nomeie o arquivo como grupoX_tarefa.ipynb, onde X é o número do grupo (exemplo: grupo1_reinforcement.ipynb).
+| 21 | XAI (SHAP/LIME) | Explicabilidade e interpretação de modelos de Machine Learning | 19/11/2026 |
+| 22 | Fine-tuning (LoRA/QLoRA) | Transfer Learning, ajuste fino e adaptação eficiente de LLMs | 24/11/2026 |
+| 23 | [Reinforcement Learning](./reinforcement/) | Aprendizado por reforço, recompensas, exploração e Q-Learning | 26/11/2026 |
 -->
-
-Fique atento(a) às atualizações, pois novos desafios serão adicionados ao longo do curso!
 
 ### Colabore e Aprenda Junto!
 
-Seu engajamento e troca de conhecimento são fundamentais para o sucesso do curso. Participe das discussões, compartilhe insights e aprenda com diferentes abordagens!
+**Fique atento(a) às atualizações, pois novos desafios serão adicionados ao longo do curso!** Seu engajamento e troca de conhecimento são fundamentais para o sucesso do curso. Participe das discussões, compartilhe insights e aprenda com diferentes abordagens!
 
 - **Boa Sorte!**
