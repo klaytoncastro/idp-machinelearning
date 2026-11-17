@@ -73,7 +73,6 @@ O repositório é organizado em subpastas, cada uma correspondente a um desafio 
 
 Cada desafio é uma experiência prática, onde você aplicará o conhecimento adquirido para explorar novas ferramentas, técnicas e resolver problemas reais. Desde a análise exploratória de dados até a construção, implantação e otimização de modelos de Machine Learning, você terá a oportunidade de aprofundar seu aprendizado de forma progressiva.
 
-
 | **#** | **Atividade** | **Desafio / Conteúdo** | **Data de referência** |
 | --- | --- | --- | --- |
 | 01 | [Jupyter & Python](./jupyter/) | Preparação do ambiente e análise exploratória de dados com notebooks | 11/08/2026 |
@@ -91,9 +90,9 @@ Cada desafio é uma experiência prática, onde você aplicará o conhecimento a
 | 13 | [CRISP-DM](./crisp-dm/) | Metodologia e organização de um projeto de Machine Learning de ponta a ponta | 01/10/2026 |
 | 14 | [AutoML](./automl/) | Automação e comparação de modelos com PyCaret | 06/10/2026 |
 | 15 | [MLflow & DVC](./mlflow/) | Versionamento de dados, pipelines e rastreamento de experimentos | 08/10/2026 |
-| 16 | [RNA](./rna/) | Redes neurais artificiais, perceptrons, treinamento e funções de ativação | 13/10/2026 |
-| 17 | [MongoDB](./mongodb/) | Armazenamento e consulta de dados para aplicações de ML | 15/10/2026 |
-| 18 | [MinIO](./minio/) | Armazenamento de objetos e integração com pipelines e Data Lake | 20/10/2026 |
+| 16 | [MongoDB](./mongodb/) | Armazenamento e consulta de dados para aplicações de ML | 15/10/2026 |
+| 17 | [MinIO](./minio/) | Armazenamento de objetos e integração com pipelines e Data Lake | 20/10/2026 |
+| 18 | [RNA](./rna/) | Redes neurais artificiais, perceptrons, treinamento e funções de ativação | 13/10/2026 |
 | 19 | [NLP](./nlp/) | Análise de sentimentos, TF-IDF, embeddings, similaridade e Transformers | 03/11/2026 |
 | 20 | [Ollama](./ollama/) | Execução local de LLMs, APIs, embeddings e introdução a RAG | 12/11/2026 |
 
