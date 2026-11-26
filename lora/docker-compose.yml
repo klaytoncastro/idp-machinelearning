@@ -1,0 +1,13 @@
+services:
+  finetuning:
+    build: .
+    init: true
+    mem_limit: 4g
+    cpus: 4
+    environment:
+      HF_HOME: /cache/huggingface
+    volumes:
+      - ./resultados:/app/resultados
+      - modelo_cache:/cache/huggingface
+volumes:
+  modelo_cache:

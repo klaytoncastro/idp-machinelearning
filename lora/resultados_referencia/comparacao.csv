@@ -1,0 +1,63 @@
+texto,categoria,ranking_antes,ranking_depois,geracao_antes,geracao_depois
+Os pacotes não atravessam a ligação entre os prédios.,REDE,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+O servidor de nomes devolve endereço incorreto para o serviço.,REDE,REDE,REDE,"{
+  ""categoria"":""REDE"",
+  ""nome"":""O Servidor de Nomes""","{""categoria"":""REDE""}"
+"Após alterar a VLAN, o equipamento ficou sem comunicação.",REDE,REDE,REDE,"{
+  ""categoria"":""REDE"",
+  ""vlan"":""10000"",
+  ""c","{""categoria"":""REDE""}"
+A sessão de acesso remoto perde o túnel antes de conectar.,REDE,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""status"":""cancelled"",
+  ""message"":""A sessão","{""categoria"":""ACESSO""}"
+A estação não recebe configuração automática de IP.,REDE,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+A regra de filtragem descarta o tráfego destinado à porta 8443.,REDE,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+Duas transações disputam o mesmo registro e não avançam.,BANCO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""registro"":""12345678","{""categoria"":""ACESSO""}"
+O atraso da réplica aumentou depois da carga de dados.,BANCO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""atraso"":""aumentou depois da carg","{""categoria"":""ACESSO""}"
+A consulta faz leitura sequencial de milhões de linhas.,BANCO,REDE,REDE,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""REDE""}"
+A cópia de segurança da base não pode ser restaurada.,BANCO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+O PostgreSQL atingiu o limite de conexões simultâneas.,BANCO,REDE,REDE,"{""categoria"":""REDE""}, substituindo REDE pela categoria correta.","{""categoria"":""REDE""}"
+A inclusão do registro foi rejeitada por chave estrangeira.,BANCO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+O identificador corporativo existe mas está desabilitado.,ACESSO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""id"":""1234567890","{""categoria"":""REDE""}"
+"Consigo entrar, porém o sistema nega a autorização para a função.",ACESSO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""autorização"":""contrato"",
+  ""aut","{""categoria"":""ACESSO""}"
+Preciso substituir o aplicativo que gera o código de autenticação.,ACESSO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+O acesso da pessoa desligada deve ser cancelado.,ACESSO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""categoria"":""BANCO"",
+  ""categ","{""categoria"":""ACESSO""}"
+A credencial venceu e não consigo iniciar a sessão.,ACESSO,REDE,ACESSO,"{""categoria"":""REDE""}, substituindo REDE pela categoria correta.","{""categoria"":""ACESSO""}"
+Quero habilitar uma conta para a nova integrante da equipe.,ACESSO,REDE,ACESSO,"{
+  ""categoria"":""REDE"",
+  ""nome"":""TIP"",
+  ""id"":""12","{""categoria"":""ACESSO""}"

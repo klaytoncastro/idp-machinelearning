@@ -1,0 +1,108 @@
+{
+  "descricao": "Exemplos fictícios escritos para ensino. Cada partição contém frases distintas. Não representam uma amostra de produção.",
+  "train": {
+    "REDE": [
+      "Não consigo resolver o nome do servidor no DNS.",
+      "O computador perdeu a conectividade com a rede local.",
+      "A conexão VPN cai a cada poucos minutos.",
+      "O switch não encaminha os pacotes desta estação.",
+      "A porta TCP está bloqueada no firewall.",
+      "O roteador não encontra a rota para a sub-rede.",
+      "O endereço IP foi configurado com a máscara errada.",
+      "A consulta ao DNS termina por tempo esgotado.",
+      "A rede sem fio não permite alcançar o gateway.",
+      "A interface de rede está sem link físico.",
+      "Precisamos liberar a comunicação entre duas sub-redes.",
+      "O ping para o gateway apresenta perda de pacotes.",
+      "A aplicação não alcança o destino após mudar a rota.",
+      "O cliente VPN não estabelece o túnel de comunicação.",
+      "Há grande latência na comunicação entre as filiais.",
+      "O DHCP não entrega um endereço IP ao computador.",
+      "A regra de firewall está impedindo a conexão TCP.",
+      "A VLAN da estação não alcança a rede de servidores."
+    ],
+    "BANCO": [
+      "A consulta SQL está demorando mais que o habitual.",
+      "A tabela de clientes precisa de um índice no PostgreSQL.",
+      "O banco de dados está com muitas sessões bloqueadas.",
+      "O backup do PostgreSQL terminou com erro.",
+      "A transação ficou aguardando um lock na tabela.",
+      "O plano de execução da consulta está fazendo uma varredura completa.",
+      "A replicação do banco está atrasada.",
+      "Precisamos restaurar o backup de uma base de dados.",
+      "O comando INSERT falha por violação de chave primária.",
+      "A conexão com o PostgreSQL informa excesso de sessões.",
+      "A tabela de pedidos ficou presa em um deadlock.",
+      "O índice da tabela foi removido por engano.",
+      "A rotina de manutenção do banco falhou durante o vacuum.",
+      "A migration SQL não conseguiu criar uma coluna.",
+      "O disco que armazena os arquivos do banco está cheio.",
+      "O SELECT ficou lento depois que a tabela cresceu.",
+      "A réplica do PostgreSQL parou de receber transações.",
+      "O banco rejeitou a atualização por uma restrição de integridade."
+    ],
+    "ACESSO": [
+      "Esqueci minha senha e preciso redefini-la.",
+      "Minha conta foi bloqueada após várias tentativas de login.",
+      "O usuário precisa de permissão para acessar o relatório.",
+      "O segundo fator de autenticação não reconhece meu código.",
+      "Solicito a criação de uma conta para uma nova pessoa da equipe.",
+      "O perfil do usuário não permite abrir a tela administrativa.",
+      "A senha expirou e o sistema exige a troca.",
+      "Preciso remover a permissão de um usuário desligado.",
+      "A autenticação recusa minhas credenciais.",
+      "O grupo de acesso não inclui a nova equipe.",
+      "Meu token de autenticação foi perdido.",
+      "Solicito desbloquear a conta corporativa.",
+      "O usuário entrou no sistema mas não tem o perfil necessário.",
+      "O login informa que a senha está incorreta.",
+      "Precisamos revogar as credenciais temporárias.",
+      "A nova pessoa ainda não recebeu uma conta corporativa.",
+      "A permissão de leitura foi retirada do meu perfil.",
+      "Não recebo o código de verificação para concluir o login."
+    ]
+  },
+  "validation": {
+    "REDE": [
+      "O gateway não responde às estações deste andar.",
+      "O túnel VPN é encerrado durante a transferência de arquivos.",
+      "A nova rota não anuncia o segmento de servidores."
+    ],
+    "BANCO": [
+      "Uma transação longa impede alterações na tabela de faturas.",
+      "A restauração da base de homologação não concluiu.",
+      "O otimizador deixou de usar o índice da consulta SQL."
+    ],
+    "ACESSO": [
+      "Meu perfil perdeu a autorização para consultar os documentos.",
+      "A conta de uma pessoa recém-contratada ainda não existe.",
+      "Quero cadastrar um novo dispositivo para o segundo fator."
+    ]
+  },
+  "test": {
+    "REDE": [
+      "Os pacotes não atravessam a ligação entre os prédios.",
+      "O servidor de nomes devolve endereço incorreto para o serviço.",
+      "Após alterar a VLAN, o equipamento ficou sem comunicação.",
+      "A sessão de acesso remoto perde o túnel antes de conectar.",
+      "A estação não recebe configuração automática de IP.",
+      "A regra de filtragem descarta o tráfego destinado à porta 8443."
+    ],
+    "BANCO": [
+      "Duas transações disputam o mesmo registro e não avançam.",
+      "O atraso da réplica aumentou depois da carga de dados.",
+      "A consulta faz leitura sequencial de milhões de linhas.",
+      "A cópia de segurança da base não pode ser restaurada.",
+      "O PostgreSQL atingiu o limite de conexões simultâneas.",
+      "A inclusão do registro foi rejeitada por chave estrangeira."
+    ],
+    "ACESSO": [
+      "O identificador corporativo existe mas está desabilitado.",
+      "Consigo entrar, porém o sistema nega a autorização para a função.",
+      "Preciso substituir o aplicativo que gera o código de autenticação.",
+      "O acesso da pessoa desligada deve ser cancelado.",
+      "A credencial venceu e não consigo iniciar a sessão.",
+      "Quero habilitar uma conta para a nova integrante da equipe."
+    ]
+  }
+}

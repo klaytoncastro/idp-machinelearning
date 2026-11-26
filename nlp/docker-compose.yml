@@ -5,7 +5,7 @@ services:
     build: .
     container_name: flask_app
     ports:
-      - "5000:5000"
+      - "8500:5000"
 
     volumes:
       - ./app.py:/app/app.py

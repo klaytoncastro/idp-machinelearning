@@ -1,0 +1,474 @@
+{
+  "antes": [
+    {
+      "texto": "Os pacotes não atravessam a ligação entre os prédios.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6311407685279846,
+        "BANCO": -0.8907574415206909,
+        "ACESSO": -0.9508880376815796
+      }
+    },
+    {
+      "texto": "O servidor de nomes devolve endereço incorreto para o serviço.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"nome\":\"O Servidor de Nomes\"",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.5567173957824707,
+        "BANCO": -0.9443444013595581,
+        "ACESSO": -1.0134053230285645
+      }
+    },
+    {
+      "texto": "Após alterar a VLAN, o equipamento ficou sem comunicação.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"vlan\":\"10000\",\n  \"c",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.7269451022148132,
+        "BANCO": -1.030601143836975,
+        "ACESSO": -1.0632569789886475
+      }
+    },
+    {
+      "texto": "A sessão de acesso remoto perde o túnel antes de conectar.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"status\":\"cancelled\",\n  \"message\":\"A sessão",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.7087195515632629,
+        "BANCO": -0.9700639843940735,
+        "ACESSO": -0.8467985987663269
+      }
+    },
+    {
+      "texto": "A estação não recebe configuração automática de IP.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6837022304534912,
+        "BANCO": -0.9334346055984497,
+        "ACESSO": -0.84882652759552
+      }
+    },
+    {
+      "texto": "A regra de filtragem descarta o tráfego destinado à porta 8443.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6391009092330933,
+        "BANCO": -0.913577675819397,
+        "ACESSO": -0.931725025177002
+      }
+    },
+    {
+      "texto": "Duas transações disputam o mesmo registro e não avançam.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"registro\":\"12345678",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6328623294830322,
+        "BANCO": -0.9358158111572266,
+        "ACESSO": -1.0456054210662842
+      }
+    },
+    {
+      "texto": "O atraso da réplica aumentou depois da carga de dados.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"atraso\":\"aumentou depois da carg",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.5916228294372559,
+        "BANCO": -0.8775237798690796,
+        "ACESSO": -0.8475152850151062
+      }
+    },
+    {
+      "texto": "A consulta faz leitura sequencial de milhões de linhas.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6981508135795593,
+        "BANCO": -1.0299875736236572,
+        "ACESSO": -0.9494474530220032
+      }
+    },
+    {
+      "texto": "A cópia de segurança da base não pode ser restaurada.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.701457679271698,
+        "BANCO": -0.9105018377304077,
+        "ACESSO": -0.9163810610771179
+      }
+    },
+    {
+      "texto": "O PostgreSQL atingiu o limite de conexões simultâneas.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\"categoria\":\"REDE\"}, substituindo REDE pela categoria correta.",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.5184034109115601,
+        "BANCO": -0.89056795835495,
+        "ACESSO": -0.97407466173172
+      }
+    },
+    {
+      "texto": "A inclusão do registro foi rejeitada por chave estrangeira.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6574718356132507,
+        "BANCO": -0.9412544965744019,
+        "ACESSO": -0.8596960306167603
+      }
+    },
+    {
+      "texto": "O identificador corporativo existe mas está desabilitado.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"id\":\"1234567890",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6549814939498901,
+        "BANCO": -0.9672448039054871,
+        "ACESSO": -1.0004005432128906
+      }
+    },
+    {
+      "texto": "Consigo entrar, porém o sistema nega a autorização para a função.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"autorização\":\"contrato\",\n  \"aut",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.7479965686798096,
+        "BANCO": -1.007254958152771,
+        "ACESSO": -1.043487310409546
+      }
+    },
+    {
+      "texto": "Preciso substituir o aplicativo que gera o código de autenticação.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6507138013839722,
+        "BANCO": -0.8625814318656921,
+        "ACESSO": -0.9681066274642944
+      }
+    },
+    {
+      "texto": "O acesso da pessoa desligada deve ser cancelado.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"categoria\":\"BANCO\",\n  \"categ",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.571867823600769,
+        "BANCO": -0.8638292551040649,
+        "ACESSO": -0.7540724277496338
+      }
+    },
+    {
+      "texto": "A credencial venceu e não consigo iniciar a sessão.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\"categoria\":\"REDE\"}, substituindo REDE pela categoria correta.",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.5818101167678833,
+        "BANCO": -0.8811796307563782,
+        "ACESSO": -0.7889205813407898
+      }
+    },
+    {
+      "texto": "Quero habilitar uma conta para a nova integrante da equipe.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\n  \"categoria\":\"REDE\",\n  \"nome\":\"TIP\",\n  \"id\":\"12",
+      "json_valido": false,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.6305293440818787,
+        "BANCO": -0.9689157605171204,
+        "ACESSO": -1.0489227771759033
+      }
+    }
+  ],
+  "depois": [
+    {
+      "texto": "Os pacotes não atravessam a ligação entre os prédios.",
+      "categoria": "REDE",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.0980720967054367,
+        "BANCO": -0.25850439071655273,
+        "ACESSO": -0.07671824842691422
+      }
+    },
+    {
+      "texto": "O servidor de nomes devolve endereço incorreto para o serviço.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\"categoria\":\"REDE\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.06401856243610382,
+        "BANCO": -0.28238052129745483,
+        "ACESSO": -0.11318091303110123
+      }
+    },
+    {
+      "texto": "Após alterar a VLAN, o equipamento ficou sem comunicação.",
+      "categoria": "REDE",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\"categoria\":\"REDE\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.09039351344108582,
+        "BANCO": -0.18157020211219788,
+        "ACESSO": -0.11466596275568008
+      }
+    },
+    {
+      "texto": "A sessão de acesso remoto perde o túnel antes de conectar.",
+      "categoria": "REDE",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.22223836183547974,
+        "BANCO": -0.23940034210681915,
+        "ACESSO": -0.03206285089254379
+      }
+    },
+    {
+      "texto": "A estação não recebe configuração automática de IP.",
+      "categoria": "REDE",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.11417663097381592,
+        "BANCO": -0.24602393805980682,
+        "ACESSO": -0.0707489401102066
+      }
+    },
+    {
+      "texto": "A regra de filtragem descarta o tráfego destinado à porta 8443.",
+      "categoria": "REDE",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.11675356328487396,
+        "BANCO": -0.19250787794589996,
+        "ACESSO": -0.08779910951852798
+      }
+    },
+    {
+      "texto": "Duas transações disputam o mesmo registro e não avançam.",
+      "categoria": "BANCO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.13049469888210297,
+        "BANCO": -0.2006044089794159,
+        "ACESSO": -0.0763523280620575
+      }
+    },
+    {
+      "texto": "O atraso da réplica aumentou depois da carga de dados.",
+      "categoria": "BANCO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.12224262207746506,
+        "BANCO": -0.25510209798812866,
+        "ACESSO": -0.06281878799200058
+      }
+    },
+    {
+      "texto": "A consulta faz leitura sequencial de milhões de linhas.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\"categoria\":\"REDE\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.08576032519340515,
+        "BANCO": -0.2295467108488083,
+        "ACESSO": -0.10897686332464218
+      }
+    },
+    {
+      "texto": "A cópia de segurança da base não pode ser restaurada.",
+      "categoria": "BANCO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.13379062712192535,
+        "BANCO": -0.16220082342624664,
+        "ACESSO": -0.10274945199489594
+      }
+    },
+    {
+      "texto": "O PostgreSQL atingiu o limite de conexões simultâneas.",
+      "categoria": "BANCO",
+      "predicao_ranking": "REDE",
+      "resposta_livre": "{\"categoria\":\"REDE\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.07877333462238312,
+        "BANCO": -0.17073199152946472,
+        "ACESSO": -0.14614614844322205
+      }
+    },
+    {
+      "texto": "A inclusão do registro foi rejeitada por chave estrangeira.",
+      "categoria": "BANCO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.14192986488342285,
+        "BANCO": -0.18993665277957916,
+        "ACESSO": -0.07320638000965118
+      }
+    },
+    {
+      "texto": "O identificador corporativo existe mas está desabilitado.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"REDE\"}",
+      "json_valido": true,
+      "geracao_correta": false,
+      "scores": {
+        "REDE": -0.09566546976566315,
+        "BANCO": -0.2065231055021286,
+        "ACESSO": -0.09255538135766983
+      }
+    },
+    {
+      "texto": "Consigo entrar, porém o sistema nega a autorização para a função.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.16824382543563843,
+        "BANCO": -0.20525279641151428,
+        "ACESSO": -0.055565010756254196
+      }
+    },
+    {
+      "texto": "Preciso substituir o aplicativo que gera o código de autenticação.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.27981695532798767,
+        "BANCO": -0.35344505310058594,
+        "ACESSO": -0.015719396993517876
+      }
+    },
+    {
+      "texto": "O acesso da pessoa desligada deve ser cancelado.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.21912939846515656,
+        "BANCO": -0.2180671989917755,
+        "ACESSO": -0.03581509739160538
+      }
+    },
+    {
+      "texto": "A credencial venceu e não consigo iniciar a sessão.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.17291849851608276,
+        "BANCO": -0.2151574194431305,
+        "ACESSO": -0.04717067629098892
+      }
+    },
+    {
+      "texto": "Quero habilitar uma conta para a nova integrante da equipe.",
+      "categoria": "ACESSO",
+      "predicao_ranking": "ACESSO",
+      "resposta_livre": "{\"categoria\":\"ACESSO\"}",
+      "json_valido": true,
+      "geracao_correta": true,
+      "scores": {
+        "REDE": -0.13350309431552887,
+        "BANCO": -0.28360697627067566,
+        "ACESSO": -0.05671403929591179
+      }
+    }
+  ]
+}
